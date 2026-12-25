@@ -8,7 +8,7 @@ def home():
     return """
     <h1>Welcome to DevOps End-to-End Project</h1>
     <p>Application deployed using Docker on AWS EC2.</p>
-    <h3>Learning Checklist</h3>
+    <h3>Learning CI/CD Checklist</h3>
     <ul>
         <li>AWS EC2</li>
         <li>Terraform</li>
